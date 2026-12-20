@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="620" viewBox="0 0 1080 620">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="100%" stop-color="#111a2e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="620" rx="18" fill="url(#bg)"/>
+  <rect x="24" y="24" width="1032" height="572" rx="14" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="48" y="72" fill="#f8fafc" font-family="monospace, sans-serif" font-size="28" font-weight="bold">PYRAMIDE ↔ ANTIGRAVITY OFFLINE BRIDGE</text>
+  <text x="48" y="100" fill="#94a3b8" font-family="monospace, sans-serif" font-size="15">Verified Hardware Snapshot • Android 15 aarch64 • 100% Offline Loopback (127.0.0.1:8795)</text>
+  <rect x="48" y="114" width="984" height="3" fill="url(#accent)" rx="2"/>
+
+  <!-- Card 1: PyTorch & Vulkan -->
+  <rect x="48" y="138" width="476" height="205" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="68" y="170" fill="#38bdf8" font-family="monospace, sans-serif" font-size="18" font-weight="bold">1. TENSOR, PYTORCH &amp; VULKAN GPU</text>
+  <text x="68" y="202" fill="#e2e8f0" font-family="monospace, sans-serif" font-size="14">• PyTorch 2.15.0 (512×512 GEMM): 38.93 ms (6.9 GFLOPS)</text>
+  <text x="68" y="228" fill="#e2e8f0" font-family="monospace, sans-serif" font-size="14">• NumPy 2.5.0 NEON (1024×1024):  63.10 ms (34.02 GFLOPS)</text>
+  <text x="68" y="254" fill="#e2e8f0" font-family="monospace, sans-serif" font-size="14">• Parallel 6-Thread 256×256:     5.10 ms</text>
+  <text x="68" y="280" fill="#4ade80" font-family="monospace, sans-serif" font-size="14">• Adreno 710 Vulkan 1.3.284:     PASS (1 MB buffer mapped)</text>
+  <text x="68" y="316" fill="#94a3b8" font-family="monospace, sans-serif" font-size="13">ARMv8.2 asimd/fphp/asimddp • 8 Cores • 11.11 GB RAM</text>
+
+  <!-- Card 2: Noisy Quantum & VQE -->
+  <rect x="556" y="138" width="476" height="205" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="576" y="170" fill="#a78bfa" font-family="monospace, sans-serif" font-size="18" font-weight="bold">2. NOISY OPENQASM 2.0 &amp; VQE</text>
+  <text x="576" y="202" fill="#e2e8f0" font-family="monospace, sans-serif" font-size="14">• Ideal Bell (2048 shots): |00⟩=1035  |11⟩=1013</text>
+  <text x="576" y="228" fill="#fbbf24" font-family="monospace, sans-serif" font-size="14">• Noisy (p=0.05): |00⟩=961 |11⟩=947 |01⟩=74 |10⟩=66</text>
+  <text x="576" y="254" fill="#e2e8f0" font-family="monospace, sans-serif" font-size="14">• VQE Ising-XY (Z0Z1 + 0.5 X0X1):</text>
+  <text x="576" y="280" fill="#4ade80" font-family="monospace, sans-serif" font-size="14">  Exact = -1.500000  |  VQE = -1.499497 (99.97%)</text>
+  <text x="576" y="316" fill="#94a3b8" font-family="monospace, sans-serif" font-size="13">Optimal params: θ = 4.6675, φ = 0.0 • Grover 3q = 94.5%</text>
+
+  <!-- Card 3: OffSec, RE & RF -->
+  <rect x="48" y="366" width="984" height="198" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="68" y="398" fill="#34d399" font-family="monospace, sans-serif" font-size="18" font-weight="bold">3. AUTHORIZED OFFSEC, REVERSE ENGINEERING &amp; LIVE RF / SENSORS</text>
+  <text x="68" y="432" fill="#e2e8f0" font-family="monospace, sans-serif" font-size="14">• Kali Rolling (PRoot amd64): Nmap 7.991 • TShark 4.6.10 • sqlmap 1.10.12#stable</text>
+  <text x="68" y="460" fill="#e2e8f0" font-family="monospace, sans-serif" font-size="14">• IDA-Style RE (arm64):       radare2 6.2.6 • Capstone cstool (000080d2 → mov x0, #0; ret)</text>
+  <text x="68" y="488" fill="#e2e8f0" font-family="monospace, sans-serif" font-size="14">• Live Hardware Telemetry:    5G/LTE/Wi-Fi RF Snapshot (284 ms) • 54 Device Sensors (OK)</text>
+  <text x="68" y="524" fill="#38bdf8" font-family="monospace, sans-serif" font-size="14">Zero-Dependency Pyramide Client SDK + Automatic /sdcard/Download/PyramideBridge/ Spooler Fallback</text>
+  <text x="68" y="548" fill="#64748b" font-family="monospace, sans-serif" font-size="12">github.com/scratchmess-hue/pyramide-antigravity-bridge • MIT License • Verified 2026-12-20</text>
+</svg>

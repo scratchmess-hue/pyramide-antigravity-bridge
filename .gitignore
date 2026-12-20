@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.env
+*.token
+.token
+inbox/
+outbox/
+*.log
+*.pid
+.DS_Store
